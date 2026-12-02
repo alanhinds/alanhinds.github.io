@@ -1,5 +1,5 @@
 ---
-title: "AEM 6700: Economics of Consumer Demand *(Scheduled)*"
+title: "AEM 6700: Economics of Consumer Demand"
 collection: teaching
 type: "Teaching assistant for graduate course"
 permalink: /teaching/2026-fall-teaching2
